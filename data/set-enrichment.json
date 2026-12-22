@@ -5,9 +5,9 @@
     "brickeconomyRequestsThisRun": 0,
     "brickeconomyUsage": {
       "quota": 100,
-      "remaining": 80,
+      "remaining": 60,
       "resets_at": "2026-12-23T00:00:00Z",
-      "used_today": 20
+      "used_today": 40
     },
     "bricklinkEnabled": false,
     "bricklinkRequestsThisRun": 0,
@@ -19,7 +19,7 @@
       "BrickEconomy 1036: 400 Client Error: Bad Request for url: https://www.brickeconomy.com/api/v1/set/1036-1?currency=EUR",
       "No metadata for 1036"
     ],
-    "lastUpdated": "2026-12-22T11:50:08Z",
+    "lastUpdated": "2026-12-22T19:29:12Z",
     "rateLimited": false,
     "rebrickableEnabled": true,
     "rebrickableRequestsThisRun": 2,
@@ -1751,7 +1751,7 @@
     },
     "21027": {
       "brickeconomyName": "Berlin",
-      "brickeconomyUpdated": "2026-12-19T19:53:54Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:41Z",
       "bricksetUpdated": "2026-10-12T22:20:15Z",
       "ean": null,
       "forecast2yEUR": 239.28,
@@ -1759,9 +1759,9 @@
       "growth12mPct": 3.71,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21027-1/32614.jpg",
       "marketNewEUR": 223.43,
-      "marketUsedEUR": 124.73,
+      "marketUsedEUR": 112.26,
       "marketUsedHighEUR": 149.67,
-      "marketUsedLowEUR": 113.77,
+      "marketUsedLowEUR": 107.83,
       "minifigs": null,
       "modelDimension1": 23.0,
       "modelDimension2": 25.0,
@@ -1780,7 +1780,7 @@
     },
     "21028": {
       "brickeconomyName": "New York City",
-      "brickeconomyUpdated": "2026-12-19T19:53:55Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:43Z",
       "bricksetUpdated": "2026-10-12T22:20:16Z",
       "ean": "0743138282213",
       "forecast2yEUR": 47.48,
@@ -1809,7 +1809,7 @@
     },
     "21029": {
       "brickeconomyName": "Buckingham Palace",
-      "brickeconomyUpdated": "2026-12-19T19:53:56Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:45Z",
       "bricksetUpdated": "2026-10-12T22:20:17Z",
       "ean": "0044968699432",
       "forecast2yEUR": 157.5,
@@ -1817,9 +1817,9 @@
       "growth12mPct": 1.59,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21029-1/7908.jpg",
       "marketNewEUR": 140.72,
-      "marketUsedEUR": 46.32,
-      "marketUsedHighEUR": 55.59,
-      "marketUsedLowEUR": 43.66,
+      "marketUsedEUR": 47.7,
+      "marketUsedHighEUR": 57.24,
+      "marketUsedLowEUR": 43.15,
       "minifigs": null,
       "modelDimension1": 10.0,
       "modelDimension2": 20.0,
@@ -1838,14 +1838,14 @@
     },
     "21034": {
       "brickeconomyName": "London",
-      "brickeconomyUpdated": "2026-12-19T19:54:01Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:54Z",
       "bricksetUpdated": "2026-10-12T22:20:18Z",
       "ean": "0780116962446",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21034-1/33552.jpg",
-      "marketNewEUR": 39.99,
+      "marketNewEUR": 35.4,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -1867,7 +1867,7 @@
     },
     "21036": {
       "brickeconomyName": "Arc de Triomphe",
-      "brickeconomyUpdated": "2026-12-19T19:54:02Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:56Z",
       "bricksetUpdated": "2026-10-12T22:20:18Z",
       "ean": "5702015865357",
       "forecast2yEUR": 150.18,
@@ -1896,7 +1896,7 @@
     },
     "21037": {
       "brickeconomyName": "LEGO House",
-      "brickeconomyUpdated": "2026-12-19T19:54:03Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:57Z",
       "bricksetUpdated": "2026-10-12T22:20:19Z",
       "ean": "5702015867481",
       "forecast2yEUR": 91.57,
@@ -1925,7 +1925,7 @@
     },
     "21041": {
       "brickeconomyName": "Great Wall of China",
-      "brickeconomyUpdated": "2026-12-19T19:54:04Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:59Z",
       "bricksetUpdated": "2026-10-12T22:20:19Z",
       "ean": "5702016111873",
       "forecast2yEUR": 106.71,
@@ -1954,7 +1954,7 @@
     },
     "21042": {
       "brickeconomyName": "Statue of Liberty",
-      "brickeconomyUpdated": "2026-12-19T19:54:05Z",
+      "brickeconomyUpdated": "2026-12-22T19:29:00Z",
       "bricksetUpdated": "2026-10-12T22:20:20Z",
       "ean": "5702016111859",
       "forecast2yEUR": 110.46,
@@ -1983,7 +1983,7 @@
     },
     "21043": {
       "brickeconomyName": "San Francisco",
-      "brickeconomyUpdated": "2026-12-19T19:54:06Z",
+      "brickeconomyUpdated": "2026-12-22T19:29:01Z",
       "bricksetUpdated": "2026-10-12T22:20:21Z",
       "ean": "5702016368307",
       "forecast2yEUR": 106.98,
@@ -2036,7 +2036,7 @@
     },
     "21045": {
       "brickeconomyName": "Trafalgar Square",
-      "brickeconomyUpdated": "2026-12-19T19:54:07Z",
+      "brickeconomyUpdated": "2026-12-22T19:29:02Z",
       "bricksetUpdated": "2026-10-12T22:20:22Z",
       "ean": "5702016368321",
       "forecast2yEUR": 113.89,
@@ -2065,7 +2065,7 @@
     },
     "21046": {
       "brickeconomyName": "Empire State Building",
-      "brickeconomyUpdated": "2026-12-19T19:54:07Z",
+      "brickeconomyUpdated": "2026-12-22T19:29:04Z",
       "ean": "5702016368338",
       "forecast2yEUR": 218.27,
       "forecast5yEUR": 273.13,
@@ -2089,7 +2089,7 @@
     },
     "21047": {
       "brickeconomyName": "Las Vegas",
-      "brickeconomyUpdated": "2026-12-19T19:54:08Z",
+      "brickeconomyUpdated": "2026-12-22T19:29:05Z",
       "ean": "5702016348897",
       "forecast2yEUR": 129.09,
       "forecast5yEUR": 172.37,
@@ -2140,7 +2140,7 @@
     },
     "21056": {
       "brickeconomyName": "Taj Mahal",
-      "brickeconomyUpdated": "2026-12-19T23:12:22Z",
+      "brickeconomyUpdated": "2026-12-22T19:29:07Z",
       "ean": "5702016914139",
       "forecast2yEUR": 146.32,
       "forecast5yEUR": 180.74,
@@ -2164,7 +2164,7 @@
     },
     "21057": {
       "brickeconomyName": "Singapore",
-      "brickeconomyUpdated": "2026-12-19T23:12:23Z",
+      "brickeconomyUpdated": "2026-12-22T19:29:09Z",
       "ean": "5702017152332",
       "forecast2yEUR": 67.42,
       "forecast5yEUR": 79.28,
@@ -2188,7 +2188,7 @@
     },
     "21060": {
       "brickeconomyName": "Himeji Castle",
-      "brickeconomyUpdated": "2026-12-19T23:12:24Z",
+      "brickeconomyUpdated": "2026-12-22T19:29:10Z",
       "ean": "5702017417721",
       "forecast2yEUR": 167.91,
       "forecast5yEUR": 190.22,
@@ -2212,7 +2212,7 @@
     },
     "21061": {
       "brickeconomyName": "Notre Dame Cathedral",
-      "brickeconomyUpdated": "2026-12-19T23:12:25Z",
+      "brickeconomyUpdated": "2026-12-22T19:29:12Z",
       "ean": "5702017582412",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
@@ -2788,7 +2788,7 @@
     },
     "21360": {
       "brickeconomyName": "Willy Wonka & the Chocolate Factory",
-      "brickeconomyUpdated": "2026-12-19T19:53:57Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:47Z",
       "ean": "5702017836409",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21360-1/160174.jpg",
@@ -3714,7 +3714,7 @@
     },
     "40865": {
       "brickeconomyName": "Buddy the Elf",
-      "brickeconomyUpdated": "2026-12-19T19:53:58Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:49Z",
       "ean": "5702018071359",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40865-1/180558.jpg",
@@ -3763,7 +3763,7 @@
     },
     "40875": {
       "brickeconomyName": "Up-Scaled Mrs. Claus Minifigure",
-      "brickeconomyUpdated": "2026-12-19T19:53:59Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:51Z",
       "ean": "5702018071410",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40875-1/180584.jpg",
@@ -4095,11 +4095,11 @@
     },
     "43268": {
       "brickeconomyName": "Lilo and Stitch Beach House",
-      "brickeconomyUpdated": "2026-12-19T19:54:00Z",
+      "brickeconomyUpdated": "2026-12-22T19:28:52Z",
       "ean": "5702017814575",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/43268-1/151625.jpg",
-      "marketNewEUR": 72.19,
+      "marketNewEUR": 71.76,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
