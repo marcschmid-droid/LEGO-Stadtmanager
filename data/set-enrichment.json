@@ -5,9 +5,9 @@
     "brickeconomyRequestsThisRun": 0,
     "brickeconomyUsage": {
       "quota": 100,
-      "remaining": 100,
+      "remaining": 80,
       "resets_at": "2026-12-25T00:00:00Z",
-      "used_today": 0
+      "used_today": 20
     },
     "bricklinkEnabled": false,
     "bricklinkRequestsThisRun": 0,
@@ -19,7 +19,7 @@
       "BrickEconomy 1036: 400 Client Error: Bad Request for url: https://www.brickeconomy.com/api/v1/set/1036-1?currency=EUR",
       "No metadata for 1036"
     ],
-    "lastUpdated": "2026-12-24T00:31:24Z",
+    "lastUpdated": "2026-12-24T11:44:45Z",
     "rateLimited": false,
     "rebrickableEnabled": true,
     "rebrickableRequestsThisRun": 2,
@@ -774,13 +774,13 @@
     },
     "10280": {
       "brickeconomyName": "Flower Bouquet",
-      "brickeconomyUpdated": "2026-12-20T23:42:50Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:23Z",
       "ean": "5702016913767",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10280-1/148035.jpg",
-      "marketNewEUR": 49.81,
+      "marketNewEUR": 49.91,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -1052,7 +1052,7 @@
     },
     "10326": {
       "brickeconomyName": "Natural History Museum",
-      "brickeconomyUpdated": "2026-12-20T23:42:52Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:26Z",
       "bricksetUpdated": "2026-10-12T22:20:05Z",
       "ean": "5702017589886",
       "forecast2yEUR": null,
@@ -1171,13 +1171,13 @@
     },
     "10344": {
       "brickeconomyName": "Lucky Bamboo",
-      "brickeconomyUpdated": "2026-12-20T23:42:53Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:28Z",
       "ean": "5702017814650",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10344-1/147724.jpg",
-      "marketNewEUR": 24.59,
+      "marketNewEUR": 24.86,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -1228,7 +1228,7 @@
     },
     "10352": {
       "brickeconomyName": "The Simpsons: Krusty Burger",
-      "brickeconomyUpdated": "2026-12-20T23:42:48Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:21Z",
       "bricksetUpdated": "2026-10-07T03:36:59Z",
       "ean": "5702017829128",
       "footprintDepth": 20.0,
@@ -1261,7 +1261,7 @@
     },
     "10354": {
       "brickeconomyName": "The Lord of the Rings: The Shire",
-      "brickeconomyUpdated": "2026-12-20T23:42:51Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:24Z",
       "bricksetUpdated": "2026-10-07T03:37:00Z",
       "ean": "5702017829135",
       "footprintDepth": 27.0,
@@ -1328,11 +1328,11 @@
     "1036": {},
     "10361": {
       "brickeconomyName": "Holiday Express Train",
-      "brickeconomyUpdated": "2026-12-20T23:42:47Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:19Z",
       "ean": "5702017829197",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10361-1/161069.jpg",
-      "marketNewEUR": 109.27,
+      "marketNewEUR": 108.4,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -2135,7 +2135,7 @@
     },
     "21054": {
       "brickeconomyName": "The White House",
-      "brickeconomyUpdated": "2026-12-20T20:11:53Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:17Z",
       "bricksetUpdated": "2026-10-14T03:52:06Z",
       "ean": "5702016617368",
       "growth12mPct": 2.55,
@@ -2498,7 +2498,7 @@
     },
     "21326": {
       "brickeconomyName": "Winnie the Pooh",
-      "brickeconomyUpdated": "2026-12-20T23:42:54Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:29Z",
       "ean": "5702016915648",
       "forecast2yEUR": 179.37,
       "forecast5yEUR": 213.4,
@@ -2522,7 +2522,7 @@
     },
     "21330": {
       "brickeconomyName": "Home Alone",
-      "brickeconomyUpdated": "2026-12-20T23:42:55Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:30Z",
       "ean": "5702017006178",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
@@ -2546,7 +2546,7 @@
     },
     "21335": {
       "brickeconomyName": "Motorized Lighthouse",
-      "brickeconomyUpdated": "2026-12-20T23:42:56Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:32Z",
       "ean": "5702017189925",
       "forecast2yEUR": 376.24,
       "forecast5yEUR": 469.59,
@@ -2570,7 +2570,7 @@
     },
     "21338": {
       "brickeconomyName": "A-Frame Cabin",
-      "brickeconomyUpdated": "2026-12-20T23:42:57Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:33Z",
       "ean": "5702017417448",
       "forecast2yEUR": 215.24,
       "forecast5yEUR": 261.9,
@@ -2594,7 +2594,7 @@
     },
     "21339": {
       "brickeconomyName": "BTS Dynamite",
-      "brickeconomyUpdated": "2026-12-20T23:42:58Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:35Z",
       "ean": "5702017417462",
       "forecast2yEUR": 86.3,
       "forecast5yEUR": 95.62,
@@ -2618,7 +2618,7 @@
     },
     "21341": {
       "brickeconomyName": "Hocus Pocus: The Sanderson Sister Cottage",
-      "brickeconomyUpdated": "2026-12-20T23:42:59Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:36Z",
       "ean": "5702017452142",
       "forecast2yEUR": 332.44,
       "forecast5yEUR": 415.75,
@@ -2642,7 +2642,7 @@
     },
     "21343": {
       "brickeconomyName": "Viking Village",
-      "brickeconomyUpdated": "2026-12-20T23:43:00Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:37Z",
       "ean": "5702017497884",
       "forecast2yEUR": 159.24,
       "forecast5yEUR": 195.74,
@@ -2666,7 +2666,7 @@
     },
     "21344": {
       "brickeconomyName": "Orient Express",
-      "brickeconomyUpdated": "2026-12-20T23:43:01Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:38Z",
       "ean": "5702017497891",
       "forecast2yEUR": 460.8,
       "forecast5yEUR": 566.75,
@@ -2690,13 +2690,13 @@
     },
     "21345": {
       "brickeconomyName": "Polaroid Camera",
-      "brickeconomyUpdated": "2026-12-20T23:43:02Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:39Z",
       "ean": "5702017599113",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21345-1/134647.jpg",
-      "marketNewEUR": 65.49,
+      "marketNewEUR": 66.03,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -2714,7 +2714,7 @@
     },
     "21347": {
       "brickeconomyName": "Red London Telephone Box",
-      "brickeconomyUpdated": "2026-12-20T23:43:03Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:40Z",
       "ean": "5702017599137",
       "forecast2yEUR": 105.73,
       "forecast5yEUR": 112.46,
@@ -2738,7 +2738,7 @@
     },
     "21352": {
       "brickeconomyName": "Magic of Disney",
-      "brickeconomyUpdated": "2026-12-20T23:43:04Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:41Z",
       "ean": "5702017599748",
       "forecast2yEUR": 92.68,
       "forecast5yEUR": 99.5,
@@ -2762,7 +2762,7 @@
     },
     "21353": {
       "brickeconomyName": "The Botanical Garden",
-      "brickeconomyUpdated": "2026-12-20T23:43:05Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:42Z",
       "ean": "5702017599786",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
@@ -2786,13 +2786,13 @@
     },
     "21359": {
       "brickeconomyName": "Italian Riviera",
-      "brickeconomyUpdated": "2026-12-20T23:43:06Z",
+      "brickeconomyUpdated": "2026-12-24T11:44:43Z",
       "ean": "5702017829272",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21359-1/158935.jpg",
-      "marketNewEUR": 259.35,
+      "marketNewEUR": 262.35,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
