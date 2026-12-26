@@ -5,9 +5,9 @@
     "brickeconomyRequestsThisRun": 0,
     "brickeconomyUsage": {
       "quota": 100,
-      "remaining": 100,
+      "remaining": 80,
       "resets_at": "2026-12-27T00:00:00Z",
-      "used_today": 0
+      "used_today": 20
     },
     "bricklinkEnabled": false,
     "bricklinkRequestsThisRun": 0,
@@ -19,7 +19,7 @@
       "BrickEconomy 1036: 400 Client Error: Bad Request for url: https://www.brickeconomy.com/api/v1/set/1036-1?currency=EUR",
       "No metadata for 1036"
     ],
-    "lastUpdated": "2026-12-26T00:18:14Z",
+    "lastUpdated": "2026-12-26T06:17:42Z",
     "rateLimited": false,
     "rebrickableEnabled": true,
     "rebrickableRequestsThisRun": 2,
@@ -1599,7 +1599,7 @@
     },
     "11388": {
       "brickeconomyName": "Venetian Neighborhood",
-      "brickeconomyUpdated": "2026-12-23T00:34:45Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:22Z",
       "ean": "5702018069868",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11388-1/182357.jpg",
@@ -2234,7 +2234,7 @@
     },
     "21061": {
       "brickeconomyName": "Notre Dame Cathedral",
-      "brickeconomyUpdated": "2026-12-22T19:29:12Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:19Z",
       "ean": "5702017582412",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
@@ -2258,7 +2258,7 @@
     },
     "21062": {
       "brickeconomyName": "Trevi Fountain",
-      "brickeconomyUpdated": "2026-12-23T00:34:44Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:21Z",
       "ean": "5702017816753",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
@@ -2282,7 +2282,7 @@
     },
     "21063": {
       "brickeconomyName": "Neuschwanstein Castle",
-      "brickeconomyUpdated": "2026-12-23T00:34:48Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:25Z",
       "ean": "5702017816760",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
@@ -2306,7 +2306,7 @@
     },
     "21064": {
       "brickeconomyName": "Paris – City of Love",
-      "brickeconomyUpdated": "2026-12-23T00:34:51Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:27Z",
       "ean": "5702018063668",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
@@ -2330,7 +2330,7 @@
     },
     "21310": {
       "brickeconomyName": "Old Fishing Store",
-      "brickeconomyUpdated": "2026-12-23T00:34:53Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:29Z",
       "ean": "5702016041057",
       "forecast2yEUR": 429.49,
       "forecast5yEUR": 502.78,
@@ -2354,7 +2354,7 @@
     },
     "21316": {
       "brickeconomyName": "The Flintstones",
-      "brickeconomyUpdated": "2026-12-23T00:34:54Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:30Z",
       "ean": "5702016396300",
       "forecast2yEUR": 150.8,
       "forecast5yEUR": 201.63,
@@ -2378,7 +2378,7 @@
     },
     "21317": {
       "brickeconomyName": "Steamboat Willie",
-      "brickeconomyUpdated": "2026-12-23T00:34:55Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:31Z",
       "ean": "5702016501995",
       "forecast2yEUR": 149.32,
       "forecast5yEUR": 181.35,
@@ -2402,7 +2402,7 @@
     },
     "21318": {
       "brickeconomyName": "Treehouse",
-      "brickeconomyUpdated": "2026-12-23T00:34:56Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:32Z",
       "ean": "5702016554205",
       "forecast2yEUR": 215.19,
       "forecast5yEUR": 238.42,
@@ -2450,7 +2450,7 @@
     },
     "21324": {
       "brickeconomyName": "123 Sesame Street",
-      "brickeconomyUpdated": "2026-12-23T00:34:56Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:33Z",
       "ean": "5702016819953",
       "forecast2yEUR": 223.41,
       "forecast5yEUR": 294.01,
@@ -2474,7 +2474,7 @@
     },
     "21325": {
       "brickeconomyName": "Medieval Blacksmith",
-      "brickeconomyUpdated": "2026-12-23T00:34:58Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:34Z",
       "ean": "5702016911985",
       "forecast2yEUR": 170.37,
       "forecast5yEUR": 182.1,
@@ -2856,7 +2856,7 @@
     },
     "21373": {
       "brickeconomyName": "Downton Abbey",
-      "brickeconomyUpdated": "2026-12-23T00:35:04Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:40Z",
       "bricksetUpdated": "2026-10-12T05:28:10Z",
       "ean": "5702018066348",
       "growth12mPct": null,
@@ -3027,7 +3027,7 @@
     },
     "40236": {
       "brickeconomyName": "Romantic Valentine Picnic",
-      "brickeconomyUpdated": "2026-12-23T00:34:59Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:35Z",
       "ean": "5702015866996",
       "growth12mPct": 2.86,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40236-1.jpg",
@@ -3125,7 +3125,7 @@
     },
     "40529": {
       "brickeconomyName": "Children's Amusement Park",
-      "brickeconomyUpdated": "2026-12-23T00:35:05Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:41Z",
       "brickeconomyUrl": "https://www.brickeconomy.com/set/40529-1/lego-childrens-amusement-park",
       "ean": "5702017166421",
       "growth12mPct": null,
@@ -3605,7 +3605,7 @@
     },
     "40766": {
       "brickeconomyName": "Tribute to Jane Austen's Books",
-      "brickeconomyUpdated": "2026-12-23T00:35:00Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:36Z",
       "ean": "5702017832081",
       "forecast2yEUR": 60.01,
       "forecast5yEUR": 68.12,
@@ -3807,7 +3807,7 @@
     },
     "40889": {
       "brickeconomyName": "Build, Paint and Play!",
-      "brickeconomyUpdated": "2026-12-23T00:34:46Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:23Z",
       "ean": "5702018071557",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40889-1/182520.jpg",
@@ -3829,7 +3829,7 @@
     },
     "40898": {
       "brickeconomyName": "Venetian Water Taxi",
-      "brickeconomyUpdated": "2026-12-23T00:34:50Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:26Z",
       "ean": "5702018071809",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40898-1/182396.jpg",
@@ -4738,7 +4738,7 @@
     },
     "7622": {
       "brickeconomyName": "Race for the Stolen Treasure",
-      "brickeconomyUpdated": "2026-12-23T00:35:01Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:37Z",
       "ean": "5702014518315",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/7622-1/65693.jpg",
@@ -4760,7 +4760,7 @@
     },
     "76386": {
       "brickeconomyName": "Hogwarts: Polyjuice Potion Mistake",
-      "brickeconomyUpdated": "2026-12-23T00:35:02Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:38Z",
       "bricksetUpdated": "2026-10-12T22:20:07Z",
       "depth": 6,
       "ean": "5702016913507",
@@ -5528,7 +5528,7 @@
     },
     "77256": {
       "brickeconomyName": "Time Machine from Back to the Future",
-      "brickeconomyUpdated": "2026-12-23T00:35:03Z",
+      "brickeconomyUpdated": "2026-12-26T06:17:39Z",
       "ean": "5702018068229",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/77256-1/162075.jpg",
