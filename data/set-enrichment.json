@@ -5,9 +5,9 @@
     "brickeconomyRequestsThisRun": 0,
     "brickeconomyUsage": {
       "quota": 100,
-      "remaining": 60,
+      "remaining": 40,
       "resets_at": "2026-12-27T00:00:00Z",
-      "used_today": 40
+      "used_today": 60
     },
     "bricklinkEnabled": false,
     "bricklinkRequestsThisRun": 0,
@@ -19,7 +19,7 @@
       "BrickEconomy 1036: 400 Client Error: Bad Request for url: https://www.brickeconomy.com/api/v1/set/1036-1?currency=EUR",
       "No metadata for 1036"
     ],
-    "lastUpdated": "2026-12-26T15:00:05Z",
+    "lastUpdated": "2026-12-26T20:13:41Z",
     "rateLimited": false,
     "rebrickableEnabled": true,
     "rebrickableRequestsThisRun": 2,
@@ -4467,7 +4467,7 @@
     },
     "6766": {
       "brickeconomyName": "Rapid River Village",
-      "brickeconomyUpdated": "2026-12-23T19:10:04Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:12Z",
       "ean": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/6766-1/11584.jpg",
@@ -4513,7 +4513,7 @@
     },
     "71006": {
       "brickeconomyName": "The Simpsons House",
-      "brickeconomyUpdated": "2026-12-23T19:10:05Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:14Z",
       "ean": "0698887888943",
       "forecast2yEUR": 586.21,
       "forecast5yEUR": 738.43,
@@ -4537,7 +4537,7 @@
     },
     "71016": {
       "brickeconomyName": "Kwik-E-Mart",
-      "brickeconomyUpdated": "2026-12-23T19:10:07Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:15Z",
       "ean": "8944444885477",
       "forecast2yEUR": 786.46,
       "forecast5yEUR": 1037.87,
@@ -4590,7 +4590,7 @@
     },
     "72046": {
       "brickeconomyName": "Game Boy",
-      "brickeconomyUpdated": "2026-12-23T19:10:08Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:17Z",
       "bricksetUpdated": "2026-10-07T03:36:14Z",
       "ean": "5702017816616",
       "footprintDepth": 3.0,
@@ -4600,7 +4600,7 @@
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/72046-1/159075.jpg",
-      "marketNewEUR": 50.05,
+      "marketNewEUR": 50.7,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -4623,7 +4623,7 @@
     },
     "72051": {
       "brickeconomyName": "Donkey Kong Arcade",
-      "brickeconomyUpdated": "2026-12-23T19:10:08Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:19Z",
       "bricksetUpdated": "2026-10-14T03:51:42Z",
       "ean": "5702018063842",
       "forecast2yEUR": null,
@@ -4652,7 +4652,7 @@
     },
     "75968": {
       "brickeconomyName": "4 Privet Drive",
-      "brickeconomyUpdated": "2026-12-23T19:10:10Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:20Z",
       "ean": "5702016616682",
       "forecast2yEUR": 64.55,
       "forecast5yEUR": 71.52,
@@ -4676,7 +4676,7 @@
     },
     "75978": {
       "brickeconomyName": "Diagon Alley",
-      "brickeconomyUpdated": "2026-12-23T19:10:12Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:21Z",
       "bricksetUpdated": "2026-10-14T03:51:43Z",
       "ean": "5702016668094",
       "forecast2yEUR": 585.38,
@@ -4705,7 +4705,7 @@
     },
     "76218": {
       "brickeconomyName": "Sanctum Sanctorum",
-      "brickeconomyUpdated": "2026-12-23T19:10:13Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:23Z",
       "bricksetUpdated": "2026-10-07T03:36:17Z",
       "ean": "5702017154619",
       "footprintDepth": 26.0,
@@ -4793,7 +4793,7 @@
     },
     "76388": {
       "brickeconomyName": "Hogsmeade Village Visit",
-      "brickeconomyUpdated": "2026-12-23T19:10:14Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:24Z",
       "bricksetUpdated": "2026-10-14T03:51:44Z",
       "ean": "5702016913675",
       "forecast2yEUR": 75.42,
@@ -4822,7 +4822,7 @@
     },
     "76389": {
       "brickeconomyName": "Hogwarts Chamber of Secrets",
-      "brickeconomyUpdated": "2026-12-23T19:10:15Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:25Z",
       "bricksetUpdated": "2026-10-14T03:51:45Z",
       "ean": "5702016913583",
       "forecast2yEUR": 157.56,
@@ -4851,7 +4851,7 @@
     },
     "76393": {
       "brickeconomyName": "Harry Potter & Hermione Granger",
-      "brickeconomyUpdated": "2026-12-23T19:10:16Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:27Z",
       "ean": "5702016971637",
       "forecast2yEUR": 224.55,
       "forecast5yEUR": 298.36,
@@ -4875,7 +4875,7 @@
     },
     "76402": {
       "brickeconomyName": "Hogwarts: Dumbledore's Office",
-      "brickeconomyUpdated": "2026-12-23T19:10:17Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:28Z",
       "bricksetUpdated": "2026-10-14T03:51:47Z",
       "ean": "5702017153438",
       "forecast2yEUR": 72.58,
@@ -4904,7 +4904,7 @@
     },
     "76403": {
       "brickeconomyName": "The Ministry of Magic",
-      "brickeconomyUpdated": "2026-12-23T19:10:18Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:30Z",
       "bricksetUpdated": "2026-10-07T03:36:19Z",
       "ean": "5702017153445",
       "footprintDepth": 21.0,
@@ -4937,7 +4937,7 @@
     },
     "76408": {
       "brickeconomyName": "12 Grimmauld Place",
-      "brickeconomyUpdated": "2026-12-23T19:10:19Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:31Z",
       "bricksetUpdated": "2026-10-07T03:36:20Z",
       "ean": "5702017189994",
       "footprintDepth": 12.0,
@@ -4966,7 +4966,7 @@
     },
     "76415": {
       "brickeconomyName": "The Battle of Hogwarts",
-      "brickeconomyUpdated": "2026-12-23T19:10:20Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:33Z",
       "bricksetUpdated": "2026-10-14T03:51:48Z",
       "ean": "5702017413198",
       "forecast2yEUR": 92.49,
@@ -4995,14 +4995,14 @@
     },
     "76419": {
       "brickeconomyName": "Hogwarts Castle and Grounds",
-      "brickeconomyUpdated": "2026-12-23T19:10:21Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:34Z",
       "bricksetUpdated": "2026-10-14T03:51:49Z",
       "ean": "5702017413228",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76419-1/123597.jpg",
-      "marketNewEUR": 146.73,
+      "marketNewEUR": 146.71,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -5024,7 +5024,7 @@
     },
     "76420": {
       "brickeconomyName": "Triwizard Tournament: The Black Lake",
-      "brickeconomyUpdated": "2026-12-23T19:10:22Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:35Z",
       "bricksetUpdated": "2026-10-14T03:51:50Z",
       "ean": "5702017413235",
       "forecast2yEUR": 67.99,
@@ -5077,14 +5077,14 @@
     },
     "76424": {
       "brickeconomyName": "Flying Ford Anglia",
-      "brickeconomyUpdated": "2026-12-24T00:30:58Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:37Z",
       "bricksetUpdated": "2026-10-14T03:51:51Z",
       "ean": "5702017583075",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76424-1/132989.jpg",
-      "marketNewEUR": 13.16,
+      "marketNewEUR": 13.11,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -5106,7 +5106,7 @@
     },
     "76426": {
       "brickeconomyName": "Hogwarts Castle Boathouse",
-      "brickeconomyUpdated": "2026-12-24T00:31:00Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:38Z",
       "bricksetUpdated": "2026-10-14T03:51:52Z",
       "ean": "5702017583099",
       "forecast2yEUR": 86.98,
@@ -5135,7 +5135,7 @@
     },
     "76428": {
       "brickeconomyName": "Hagrid's Hut: An Unexpected Visit",
-      "brickeconomyUpdated": "2026-12-24T00:31:01Z",
+      "brickeconomyUpdated": "2026-12-26T20:13:40Z",
       "bricksetUpdated": "2026-10-14T03:51:52Z",
       "ean": "5702017583105",
       "forecast2yEUR": 77.89,
