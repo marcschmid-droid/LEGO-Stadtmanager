@@ -5,9 +5,9 @@
     "brickeconomyRequestsThisRun": 0,
     "brickeconomyUsage": {
       "quota": 100,
-      "remaining": 80,
-      "resets_at": "2027-01-01T00:00:00Z",
-      "used_today": 20
+      "remaining": 100,
+      "resets_at": "2027-01-02T00:00:00Z",
+      "used_today": 0
     },
     "bricklinkEnabled": false,
     "bricklinkRequestsThisRun": 0,
@@ -19,7 +19,7 @@
       "BrickEconomy 1036: 400 Client Error: Bad Request for url: https://www.brickeconomy.com/api/v1/set/1036-1?currency=EUR",
       "No metadata for 1036"
     ],
-    "lastUpdated": "2026-12-31T16:32:40Z",
+    "lastUpdated": "2027-01-01T01:28:24Z",
     "rateLimited": false,
     "rebrickableEnabled": true,
     "rebrickableRequestsThisRun": 2,
@@ -345,7 +345,7 @@
     },
     "10245": {
       "brickeconomyName": "Santa's Workshop",
-      "brickeconomyUpdated": "2026-12-28T07:00:22Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:07Z",
       "ean": "5702015122696",
       "forecast2yEUR": 185.2,
       "forecast5yEUR": 209.28,
@@ -369,7 +369,7 @@
     },
     "10246": {
       "brickeconomyName": "Detective's Office",
-      "brickeconomyUpdated": "2026-12-28T07:00:24Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:08Z",
       "bricksetUpdated": "2026-10-12T22:19:52Z",
       "ean": "5702015348386",
       "forecast2yEUR": 465.78,
@@ -398,7 +398,7 @@
     },
     "10249": {
       "brickeconomyName": "Winter Toy Shop",
-      "brickeconomyUpdated": "2026-12-28T07:00:29Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:12Z",
       "ean": "0755835697238",
       "forecast2yEUR": 194.57,
       "forecast5yEUR": 220.17,
@@ -422,7 +422,7 @@
     },
     "10251": {
       "brickeconomyName": "Brick Bank",
-      "brickeconomyUpdated": "2026-12-28T07:00:30Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:12Z",
       "bricksetUpdated": "2026-10-12T22:19:53Z",
       "ean": "5702015591058",
       "forecast2yEUR": 767.79,
@@ -451,7 +451,7 @@
     },
     "10254": {
       "brickeconomyName": "Winter Holiday Train",
-      "brickeconomyUpdated": "2026-12-28T07:00:32Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:14Z",
       "ean": "5702015591065",
       "forecast2yEUR": 196.48,
       "forecast5yEUR": 211.93,
@@ -475,7 +475,7 @@
     },
     "10255": {
       "brickeconomyName": "Assembly Square",
-      "brickeconomyUpdated": "2026-12-28T07:00:32Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:15Z",
       "bricksetUpdated": "2026-10-12T22:19:54Z",
       "ean": "5702015865272",
       "forecast2yEUR": 394.07,
@@ -504,7 +504,7 @@
     },
     "10258": {
       "brickeconomyName": "London Bus",
-      "brickeconomyUpdated": "2026-12-28T07:00:34Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:16Z",
       "bricksetUpdated": "2026-10-12T22:19:55Z",
       "ean": "0067341926437",
       "forecast2yEUR": 153.49,
@@ -533,7 +533,7 @@
     },
     "10259": {
       "brickeconomyName": "Winter Village Station",
-      "brickeconomyUpdated": "2026-12-28T07:00:35Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:17Z",
       "ean": "5702015865302",
       "forecast2yEUR": 229.49,
       "forecast5yEUR": 269.02,
@@ -557,7 +557,7 @@
     },
     "10260": {
       "brickeconomyName": "Downtown Diner",
-      "brickeconomyUpdated": "2026-12-28T07:00:36Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:18Z",
       "bricksetUpdated": "2026-10-12T22:19:56Z",
       "ean": "5702016111842",
       "forecast2yEUR": 489.07,
@@ -586,7 +586,7 @@
     },
     "10263": {
       "brickeconomyName": "Winter Village Fire Station",
-      "brickeconomyUpdated": "2026-12-28T07:00:37Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:19Z",
       "ean": "5702016111811",
       "forecast2yEUR": 160.26,
       "forecast5yEUR": 193.06,
@@ -610,7 +610,7 @@
     },
     "10264": {
       "brickeconomyName": "Corner Garage",
-      "brickeconomyUpdated": "2026-12-28T07:00:38Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:20Z",
       "ean": "5702016368253",
       "forecast2yEUR": 363.62,
       "forecast5yEUR": 463.5,
@@ -634,7 +634,7 @@
     },
     "10266": {
       "brickeconomyName": "NASA Apollo 11 Lunar Lander",
-      "brickeconomyUpdated": "2026-12-28T07:00:39Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:21Z",
       "bricksetUpdated": "2026-10-12T22:19:58Z",
       "ean": "5702016368277",
       "forecast2yEUR": 120.03,
@@ -663,7 +663,7 @@
     },
     "10267": {
       "brickeconomyName": "Gingerbread House",
-      "brickeconomyUpdated": "2026-12-28T07:00:40Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:22Z",
       "bricksetUpdated": "2026-10-12T22:19:59Z",
       "ean": "5702016368284",
       "forecast2yEUR": 167.82,
@@ -692,7 +692,7 @@
     },
     "10270": {
       "brickeconomyName": "Bookshop",
-      "brickeconomyUpdated": "2026-12-28T07:00:42Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:23Z",
       "bricksetUpdated": "2026-10-12T22:19:59Z",
       "ean": "5702016667974",
       "forecast2yEUR": 276.53,
@@ -1555,11 +1555,11 @@
     },
     "11383": {
       "brickeconomyName": "Mayor Manor",
-      "brickeconomyUpdated": "2026-12-29T22:16:41Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:05Z",
       "ean": "5702018063644",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11383-1/177489.jpg",
-      "marketNewEUR": 95.85,
+      "marketNewEUR": 94.26,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -1577,7 +1577,7 @@
     },
     "11387": {
       "brickeconomyName": "Holiday House",
-      "brickeconomyUpdated": "2026-12-29T22:16:39Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:02Z",
       "ean": "5702018069851",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11387-1/181332.jpg",
@@ -3873,7 +3873,7 @@
     },
     "40909": {
       "brickeconomyName": "Restaurants of the World: Italy",
-      "brickeconomyUpdated": "2026-12-29T22:16:37Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:01Z",
       "ean": "5702018071892",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40909-1/182053.jpg",
@@ -3908,7 +3908,7 @@
     },
     "40914": {
       "brickeconomyName": "Retro Jukebox",
-      "brickeconomyUpdated": "2026-12-28T07:00:25Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:09Z",
       "ean": "5702018071939",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40914-1/183275.jpg",
@@ -3930,7 +3930,7 @@
     },
     "40918": {
       "brickeconomyName": "Winter Snow Globe",
-      "brickeconomyUpdated": "2026-12-28T07:00:27Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:10Z",
       "ean": "5702018071946",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40918-1/183286.jpg",
@@ -5463,7 +5463,7 @@
     },
     "76457": {
       "brickeconomyName": "Hogsmeade Village - Collectors' Edition",
-      "brickeconomyUpdated": "2026-12-29T22:16:40Z",
+      "brickeconomyUpdated": "2027-01-01T01:28:04Z",
       "ean": "5702017824314",
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76457-1/160018.jpg",
