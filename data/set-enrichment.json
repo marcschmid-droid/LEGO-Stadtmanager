@@ -5,9 +5,9 @@
     "brickeconomyRequestsThisRun": 0,
     "brickeconomyUsage": {
       "quota": 100,
-      "remaining": 100,
+      "remaining": 80,
       "resets_at": "2027-01-02T00:00:00Z",
-      "used_today": 0
+      "used_today": 20
     },
     "bricklinkEnabled": false,
     "bricklinkRequestsThisRun": 0,
@@ -19,7 +19,7 @@
       "BrickEconomy 1036: 400 Client Error: Bad Request for url: https://www.brickeconomy.com/api/v1/set/1036-1?currency=EUR",
       "No metadata for 1036"
     ],
-    "lastUpdated": "2027-01-01T01:28:24Z",
+    "lastUpdated": "2027-01-01T12:58:38Z",
     "rateLimited": false,
     "rebrickableEnabled": true,
     "rebrickableRequestsThisRun": 2,
@@ -721,7 +721,7 @@
     },
     "10275": {
       "brickeconomyName": "Elf Club House",
-      "brickeconomyUpdated": "2026-12-28T07:00:43Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:17Z",
       "ean": "5702016668025",
       "forecast2yEUR": 145.37,
       "forecast5yEUR": 178.02,
@@ -745,7 +745,7 @@
     },
     "10278": {
       "brickeconomyName": "Police Station",
-      "brickeconomyUpdated": "2026-12-28T07:00:43Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:18Z",
       "bricksetUpdated": "2026-10-12T22:20:00Z",
       "ean": "5702016913729",
       "forecast2yEUR": 302.22,
@@ -822,7 +822,7 @@
     },
     "10293": {
       "brickeconomyName": "Santa's Visit",
-      "brickeconomyUpdated": "2026-12-28T07:00:44Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:20Z",
       "bricksetUpdated": "2026-10-12T22:20:02Z",
       "ean": "702016914313",
       "forecast2yEUR": 137.92,
@@ -851,12 +851,12 @@
     },
     "10297": {
       "brickeconomyName": "Boutique Hotel",
-      "brickeconomyUpdated": "2026-12-28T19:15:12Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:21Z",
       "bricksetUpdated": "2026-10-12T22:20:03Z",
       "ean": "5702017151847",
       "forecast2yEUR": 211.74,
       "forecast5yEUR": 225.49,
-      "growth12mPct": null,
+      "growth12mPct": 2.58,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10297-1/96105.jpg",
       "marketNewEUR": 216.73,
       "marketUsedEUR": 176.08,
@@ -904,7 +904,7 @@
     },
     "10308": {
       "brickeconomyName": "Holiday Main Street",
-      "brickeconomyUpdated": "2026-12-28T19:15:15Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:23Z",
       "bricksetUpdated": "2026-10-12T22:20:04Z",
       "ean": "5702017153285",
       "forecast2yEUR": 161.55,
@@ -933,7 +933,7 @@
     },
     "10312": {
       "brickeconomyName": "Jazz Club",
-      "brickeconomyUpdated": "2026-12-28T19:15:17Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:24Z",
       "bricksetUpdated": "2026-10-07T03:36:53Z",
       "ean": "5702017416625",
       "footprintDepth": 26.0,
@@ -990,7 +990,7 @@
     },
     "10320": {
       "brickeconomyName": "Eldorado Fortress",
-      "brickeconomyUpdated": "2026-12-28T19:15:19Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:25Z",
       "bricksetUpdated": "2026-10-07T03:36:54Z",
       "ean": "5702017416922",
       "footprintDepth": 24.0,
@@ -1023,7 +1023,7 @@
     },
     "10325": {
       "brickeconomyName": "Alpine Lodge",
-      "brickeconomyUpdated": "2026-12-28T19:15:20Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:26Z",
       "bricksetUpdated": "2026-10-12T22:20:04Z",
       "ean": "5702017416953",
       "forecast2yEUR": 157.23,
@@ -1081,7 +1081,7 @@
     },
     "10332": {
       "brickeconomyName": "Medieval Town Square",
-      "brickeconomyUpdated": "2026-12-28T19:15:22Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:27Z",
       "bricksetUpdated": "2026-10-07T03:36:56Z",
       "ean": "5702017589893",
       "footprintDepth": 12.0,
@@ -1114,7 +1114,7 @@
     },
     "10339": {
       "brickeconomyName": "Santa's Post Office",
-      "brickeconomyUpdated": "2026-12-28T19:15:23Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:28Z",
       "bricksetUpdated": "2026-10-07T03:36:57Z",
       "ean": "5702017589930",
       "footprintDepth": 10.0,
@@ -1294,7 +1294,7 @@
     },
     "10359": {
       "brickeconomyName": "Fountain Garden",
-      "brickeconomyUpdated": "2026-12-28T19:15:25Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:29Z",
       "bricksetUpdated": "2026-10-07T03:37:00Z",
       "ean": "5702017815879",
       "footprintDepth": 19.0,
@@ -1350,7 +1350,7 @@
     },
     "10362": {
       "brickeconomyName": "French Café",
-      "brickeconomyUpdated": "2026-12-28T19:15:26Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:30Z",
       "bricksetUpdated": "2026-10-12T22:20:06Z",
       "ean": "5702017815886",
       "forecast2yEUR": 73.63,
@@ -1401,7 +1401,7 @@
     },
     "11023": {
       "brickeconomyName": "Green Baseplate",
-      "brickeconomyUpdated": "2026-12-28T19:15:28Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:30Z",
       "ean": "5702017184265",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
@@ -1425,13 +1425,13 @@
     },
     "11024": {
       "brickeconomyName": "Gray Baseplate",
-      "brickeconomyUpdated": "2026-12-28T19:15:29Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:31Z",
       "ean": "5702017185279",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11024-1/98179.jpg",
-      "marketNewEUR": 12.71,
+      "marketNewEUR": 13.02,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -1449,7 +1449,7 @@
     },
     "11025": {
       "brickeconomyName": "Blue Baseplate",
-      "brickeconomyUpdated": "2026-12-28T19:15:31Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:32Z",
       "ean": "5702017185286",
       "forecast2yEUR": 9.6,
       "forecast5yEUR": 11.79,
@@ -1473,7 +1473,7 @@
     },
     "11026": {
       "brickeconomyName": "White Baseplate",
-      "brickeconomyUpdated": "2026-12-28T19:15:32Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:33Z",
       "ean": "5702017185217",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
@@ -1497,7 +1497,7 @@
     },
     "11371": {
       "brickeconomyName": "Shopping Street",
-      "brickeconomyUpdated": "2026-12-28T19:15:34Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:34Z",
       "bricksetUpdated": "2026-10-12T22:20:10Z",
       "ean": "5702018032046",
       "forecast2yEUR": null,
@@ -1526,14 +1526,14 @@
     },
     "11375": {
       "brickeconomyName": "Ferrari F2004 & Michael Schumacher",
-      "brickeconomyUpdated": "2026-12-28T19:15:35Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:35Z",
       "bricksetUpdated": "2026-10-12T22:20:11Z",
       "ean": "5702018063583",
       "forecast2yEUR": null,
       "forecast5yEUR": null,
       "growth12mPct": null,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11375-1/168716.jpg",
-      "marketNewEUR": 69.43,
+      "marketNewEUR": 69.98,
       "marketUsedEUR": null,
       "marketUsedHighEUR": null,
       "marketUsedLowEUR": null,
@@ -1621,7 +1621,7 @@
     },
     "21008": {
       "brickeconomyName": "Burj Khalifa",
-      "brickeconomyUpdated": "2026-12-28T19:15:36Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:36Z",
       "ean": "5702014802599",
       "forecast2yEUR": 105.39,
       "forecast5yEUR": 114.37,
@@ -1645,7 +1645,7 @@
     },
     "21018": {
       "brickeconomyName": "United Nations Headquarters",
-      "brickeconomyUpdated": "2026-12-28T19:15:38Z",
+      "brickeconomyUpdated": "2027-01-01T12:58:37Z",
       "ean": "5702014973114",
       "forecast2yEUR": 132.5,
       "forecast5yEUR": 159.76,
